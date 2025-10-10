@@ -1,7 +1,9 @@
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
-
+  
+# Please get the data from [Portofolio Backend](https://github.com/risa0110/portofolio_backend).  
+  
 ## Available Scripts
 
 In the project directory, you can run:
