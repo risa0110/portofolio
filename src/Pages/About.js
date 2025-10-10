@@ -2,26 +2,26 @@ export default function About(){
     return(
         <>
         <section id="aboutPage">
-            <section className="container">
-            <section id="my-intro">
-                <div>
-                    <h2>RISA</h2>
-                    <p>Hi! I’m Risa, from Kanagawa in Japan.<br/>
-                        I’m currently studying Media at Tokyo University of Technology. <br/>
-                        I took a year off before my fourth year to study abroad in Vancouver, Canada. I spent two months at a language school improving my English, then moved on to a college where I did a six-month full-stack Web Development course.<br/>
-                        <br/>
-                        In my free time, I love watching anime and dramas, checking out new cafes, and hanging out with my dog.</p>
-                </div>
-                <div>
-                    <div><img src="img/tut.svg" alt=""/></div>
-                    <div><img src="img/canada.svg" alt=""/></div>
-                    <div><img src="img/tamwood.svg" alt=""/></div>
-                </div>
-                
+            <section className="container" id="my-intro">
+                <section>
+                    <div>
+                        <h2>RISA</h2>
+                        <p>Hi! I’m Risa, from Kanagawa in Japan.<br/>
+                            I’m currently studying Media at Tokyo University of Technology. <br/>
+                            I took a year off before my fourth year to study abroad in Vancouver, Canada. I spent two months at a language school improving my English, then moved on to a college where I did a six-month full-stack Web Development course.<br/>
+                            <br/>
+                            In my free time, I love watching anime and dramas, checking out new cafes, and hanging out with my dog.
+                        </p>
+                    </div>
+                    <div>
+                        <div><img src="img/tut.svg" alt=""/></div>
+                        <div><img src="img/canada.svg" alt=""/></div>
+                        <div><img src="img/tamwood.svg" alt=""/></div>
+                    </div>
+                </section>
+                <a className="btn" href="/img/resume.pdf" target="_blank" style={{padding:"0.8rem 2rem"}}>GET MY RESUME HERE</a>
             </section>
-            <a className="btn" href="/img/resume.pdf" style={{padding:"0.8rem 2rem"}}>GET MY RESUME HERE</a>
-            </section>
-            <section id="aboutme-sec" className="container">
+            <section className="container" id="aboutme-sec" >
                 <section>
                     <details>
                         <summary><h3>BIOGRAPHY</h3></summary>

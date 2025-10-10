@@ -37,26 +37,26 @@ export default function ProjectsCompo() {
             <h1>PROJECTS</h1>
             <div>
                 <div id="slider-section">
-                    <div >
-                        <div id="slider-content">
+                    <div style={{position:"relative"}}>
+                        <div id="slider-images-container">
                             {projects.map((p)=>(
                             <div id={p.id} className="slide-images"
-                                style={{transform:`translateX(-${currentIdx *800}px)`,opacity:"0.5"}}>
+                                style={{transform:`translateX(-${currentIdx *50}rem)`}}>
                                 <img src={BASEURL + 'uploads/' + p.img_url} alt={p.title}/>
                             </div>
                             ))}
                         </div>
-                        <div className="slide-contents">
+                        <div className="slider-texts-container">
                             {projects.map((p,idx)=>(
                                 idx === currentIdx && (
                                 <>
-                                    <div id={p.id} style={{justifyContent:"center"}}>
+                                    <div id={p.id}>
                                         <h2>{p.title}</h2>
                                     </div>
-                                    <div style={{justifyContent:"center"}}>
+                                    <div>
                                         <p>{p.summary}</p>
                                     </div>
-                                    <p style={{textAlign:"center"}}>{p.tools}</p>
+                                    <p className="tool-name">{p.tools}</p>
                                 </>
                             )))}
                             <p></p>

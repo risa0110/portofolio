@@ -9,15 +9,15 @@ export default function Home() {
     return (
         <>
             <section id="top-image">
-                <div id="top-image-content">
-                    <div><img id="mypic-1" src="/img/mypic-1.png" alt="my_picture"></img></div>
+                <div>
+                    <div><img src="/img/mypic-1.png" alt="my_picture" style={{height:"30rem",width:"21rem"}}/></div>
                     <div>
-                        <div id="top-page-header">
+                        <div id="top-page-content">
                             <div><h1>PORTFOLIO</h1></div>
                             <div><h1>Hello<br />I'm Risa, <br /> Web Developer</h1></div>
-                            <button onClick={()=>openContact()}>Get in touch →</button>
+                            <button onClick={()=>openContact()} className="btn">Get in touch →</button>
                         </div>
-                        <div><img id="scroll-btn" src="/img/scrolldown.png" alt="scroll_down"></img></div>
+                        <div><img id="scroll-img" src="/img/scrolldown.png" alt="scroll_down"/></div>
                     </div>
                 </div>
             </section>
